@@ -20,7 +20,7 @@ ARG S6_OVERLAY_VERSION=3.2.3.2
 # The fetch stage keeps the download tools and the tarball out of the final
 # image. The checksums come from the release's checksums.txt and are pinned here
 # so a re-tagged release cannot change what gets installed.
-FROM debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e AS fetch
+FROM debian:bookworm-slim@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c AS fetch
 
 ARG JUICEFS_VERSION
 ARG TARGETARCH
@@ -44,7 +44,7 @@ RUN case "${TARGETARCH}" in \
     && install -m 0755 /tmp/juicefs /usr/local/bin/juicefs \
     && /usr/local/bin/juicefs --version
 
-FROM debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e
+FROM debian:bookworm-slim@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c
 
 ARG S6_OVERLAY_VERSION
 ARG TARGETARCH
