@@ -75,15 +75,19 @@ If it has earned a place on your server or computer, toss a coin to your knight:
 
 The buckets and files in these pictures are made up.
 
-<p align="center">
-  <img src=".github/assets/screenshots/juicefs-1.png" alt="The gateway's object browser in a browser, showing the files in a bucket named backups" width="100%">
-  <br><em>The gateway's own object browser on port 9000, after signing in with the S3 keys</em>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/juicefs/main/.github/assets/screenshots/juicefs-1.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/juicefs/main/.github/assets/screenshots/juicefs-1-light.png" alt="The object browser of the JuiceFS gateway with seven buckets on the left and seven backup files in the bucket backups" width="100%"></picture></p>
 
-<p align="center">
-  <img src=".github/assets/screenshots/juicefs-2.png" alt="The end of the container log: the banner, then JUICEFS IS READY and a note about the generated secret key" width="100%">
-  <br><em>The end of the log after a first start, with the ready line and where the generated key is</em>
-</p>
+### Your buckets, in any browser
+
+The S3 gateway brings its own object browser on port 9000. Sign in with your S3 keys to look around, upload a file or fetch one back.
+
+<br>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/juicefs/main/.github/assets/screenshots/juicefs-2.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/juicefs/main/.github/assets/screenshots/juicefs-2-light.png" alt="The end of the JuiceFS container log with the line JUICEFS IS READY and a note about the generated secret key" width="100%"></picture></p>
+
+### Ready on the first start
+
+The container creates the file system for you, and the log tells you when it is up. It also says where to find the secret key it made.
 
 <br>
 
