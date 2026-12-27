@@ -75,19 +75,17 @@ If it has earned a place on your server or computer, toss a coin to your knight:
 
 The buckets and files in these pictures are made up.
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/juicefs/main/.github/assets/screenshots/juicefs-1.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/juicefs/main/.github/assets/screenshots/juicefs-1-light.png" alt="The object browser of the JuiceFS gateway with seven buckets on the left and seven backup files in the bucket backups" width="100%"></picture></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/juicefs/main/.github/assets/screenshots/juicefs-1.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/juicefs/main/.github/assets/screenshots/juicefs-1-light.png" alt="The object browser of the JuiceFS gateway with seven buckets on the left and seven backup files in the bucket backups" width="100%"></picture><br>
+  The S3 gateway brings its own object browser on port 9000.
+</p>
 
-### Your buckets, in any browser
+<br><br>
 
-The S3 gateway brings its own object browser on port 9000. Sign in with your S3 keys to look around, upload a file or fetch one back.
-
-<br>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/juicefs/main/.github/assets/screenshots/juicefs-2.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/juicefs/main/.github/assets/screenshots/juicefs-2-light.png" alt="The end of the JuiceFS container log with the line JUICEFS IS READY and a note about the generated secret key" width="100%"></picture></p>
-
-### Ready on the first start
-
-The container creates the file system for you, and the log tells you when it is up. It also says where to find the secret key it made.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/juicefs/main/.github/assets/screenshots/juicefs-2.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/juicefs/main/.github/assets/screenshots/juicefs-2-light.png" alt="The end of the JuiceFS container log with the line JUICEFS IS READY and a note about the generated secret key" width="100%"></picture><br>
+  The container creates the file system for you, and the log tells you when it is up.
+</p>
 
 <br>
 
