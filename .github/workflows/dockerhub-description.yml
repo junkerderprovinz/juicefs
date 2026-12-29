@@ -25,5 +25,5 @@ jobs:
           username: ${{ vars.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
           repository: ${{ vars.DOCKERHUB_USERNAME }}/juicefs
-          short-description: "The JuiceFS S3 gateway as a ready-to-run container for Unraid, with the file system created on first boot"
+          short-description: "The JuiceFS S3 gateway as a ready-to-run container, with the file system created on first boot"
           enable-url-completion: true

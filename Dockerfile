@@ -51,7 +51,7 @@ ARG TARGETARCH
 ARG JUICEFS_VERSION
 
 LABEL org.opencontainers.image.title="JuiceFS" \
-      org.opencontainers.image.description="JuiceFS S3 gateway, plug-and-play for Unraid" \
+      org.opencontainers.image.description="The JuiceFS S3 gateway as a ready-to-run container, with the file system created on first boot" \
       org.opencontainers.image.source="https://github.com/junkerderprovinz/juicefs" \
       org.opencontainers.image.licenses="Apache-2.0" \
       org.opencontainers.image.version="${JUICEFS_VERSION}" \

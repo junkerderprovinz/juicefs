@@ -23,7 +23,7 @@ while [ "$i" -lt 150 ]; do
     sleep 2
 done
 
-/usr/local/bin/print-banner.sh "JuiceFS" "S3 gateway over a database and an object store, plug-and-play for Unraid"
+/usr/local/bin/print-banner.sh "JuiceFS" "S3 gateway over a database and an object store"
 
 GREEN='\033[0;32m'
 YELLOW='\033[0;33m'
